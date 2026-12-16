@@ -133,7 +133,7 @@ jobs:
           git add package.json package-lock.json src-tauri/tauri.conf.json src-tauri/Cargo.toml src-tauri/Cargo.lock
           git commit -m "Sürüm $NEXT"
           git push origin HEAD:main
-          git tag -a "v$NEXT" -m "Özgürce İzle $NEXT"
+          git tag -a "v$NEXT" -m "AtiTv $NEXT"
           git push origin "v$NEXT"
           # GITHUB_TOKEN ile gönderilen etiket diğer iş akışlarını tetiklemez
           # (GitHub kuralı); Release iş akışı bu yüzden doğrudan başlatılır.
