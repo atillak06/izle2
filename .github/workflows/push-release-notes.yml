@@ -96,14 +96,14 @@ jobs:
             gh api -X PATCH "repos/${GITHUB_REPOSITORY}/releases/${draft_id}" \
               -f tag_name="$TARGET_TAG" \
               -f target_commitish="main" \
-              -f name="Özgürce İzle ${TARGET_TAG}" \
+              -f name="AtiTv ${TARGET_TAG}" \
               -F body=@notes.md \
               -F draft=true >/dev/null
           else
             gh api -X POST "repos/${GITHUB_REPOSITORY}/releases" \
               -f tag_name="$TARGET_TAG" \
               -f target_commitish="main" \
-              -f name="Özgürce İzle ${TARGET_TAG}" \
+              -f name="AtiTv ${TARGET_TAG}" \
               -F body=@notes.md \
               -F draft=true >/dev/null
           fi
